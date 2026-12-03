@@ -1,0 +1,22 @@
+[project]
+name = "huggingface-agents-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Dadogg80", email = "41997352+Dadogg80@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "huggingface-hub>=2.5.0",
+    "jinja2>=3.1.6",
+    "ollama>=0.6.4",
+    "transformers>=5.25.1",
+]
+
+[project.scripts]
+huggingface-agents-course = "huggingface_agents_course:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
